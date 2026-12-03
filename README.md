@@ -17,7 +17,7 @@
 
 ---
 
-## ✨ Öne Çıkan Özellikler
+## Öne Çıkan Özellikler
 
 - **%100 Çevrimdışı ve Güvenli:** Dosyalarınız hiçbir sunucuya yüklenmez; tüm dönüştürme işlemleri doğrudan bilgisayarınızda gerçekleşir.
 - **Sürükle-Bırak & Toplu İşlem:** Tekli veya çoklu dosya ve klasörleri sürükleyip bırakarak paralel işlem motoruyla hızlıca dönüştürün.
@@ -28,7 +28,7 @@
 
 ---
 
-## 📂 Desteklenen Formatlar (80+ Uzantı)
+## Desteklenen Formatlar (80+ Uzantı)
 
 | Kategori | Giriş Uzantıları | Hedef Formatlar (Çıktı) |
 | :--- | :--- | :--- |
@@ -39,7 +39,7 @@
 
 ---
 
-## 🚀 Kurulum
+## Kurulum
 
 1. [Releases](https://github.com/fullindir-flood/fullindir-converter/releases/latest) sayfasından **`FullIndirConverter_Setup_0.0.2.exe`** dosyasını indirin.
 2. Kurulum sihirbazını çalıştırıp adımları takip edin *(FFmpeg medya motoru kurulumla birlikte otomatik olarak gelir)*.
@@ -47,6 +47,6 @@
 
 ---
 
-## 🌐 Topluluk ve Destek
+## Topluluk ve Destek
 
 Bu yazılım **[fullindir.biz](https://fullindir.biz)** topluluğu için ücretsiz ve reklamsız olarak sunulmaktadır.
